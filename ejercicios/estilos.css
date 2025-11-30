@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #000000;
+    background-color: #efefef;
+    margin: 0;
+    padding: 0;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 2.5rem;
+    margin: 20px 0;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.articulo {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    overflow: hidden;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.nombre {
+    font-size: 1.5rem;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.descripcion {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.precio {
+    font-size: 1.2rem;
+    color: black;
+    margin-bottom: 15px;
+}
+
+.imagen {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
